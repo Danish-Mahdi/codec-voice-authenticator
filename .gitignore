@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.vscode/
+.idea/
+
+profiles/
+results/
+results_old/
+
+data/
+*.wav
+*.mp3
+*.flac
+
+venv/
+.venv/
