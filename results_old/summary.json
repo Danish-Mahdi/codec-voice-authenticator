@@ -1,0 +1,14 @@
+{
+  "n_speakers": 4,
+  "n_genuine_trials": 20,
+  "n_impostor_trials": 60,
+  "genuine_score_mean": 0.788986113667488,
+  "genuine_score_std": 0.1342264426917846,
+  "impostor_score_mean": 0.21948558663328488,
+  "impostor_score_std": 0.12716111307877057,
+  "eer_percent": 4.166666666666667,
+  "eer_threshold": 0.41100000000000003,
+  "far_at_default_threshold": 0.0,
+  "frr_at_default_threshold": 0.45,
+  "default_threshold": 0.82
+}

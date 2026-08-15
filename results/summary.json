@@ -1,0 +1,67 @@
+{
+  "n_speakers": 4,
+  "enrollment_per_speaker": 10,
+  "development_per_speaker": 5,
+  "final_test_per_speaker": 5,
+  "development_genuine_trials": 20,
+  "development_impostor_trials": 60,
+  "final_genuine_trials": 20,
+  "final_impostor_trials": 60,
+  "development_genuine_mean": 0.8334122747182846,
+  "development_genuine_std": 0.06316875809843803,
+  "development_impostor_mean": 0.22629041261970997,
+  "development_impostor_std": 0.12174299735958262,
+  "development_eer_percent": 0.0,
+  "development_eer_threshold": 0.41480000000000006,
+  "target_far_for_threshold_selection": 0.01,
+  "selected_threshold": 0.41480000000000006,
+  "development_far_at_selected_threshold": 0.0,
+  "development_frr_at_selected_threshold": 0.0,
+  "final_genuine_mean": 0.7745123460888863,
+  "final_genuine_std": 0.1362689841207555,
+  "final_impostor_mean": 0.21541024946297208,
+  "final_impostor_std": 0.12522937674074938,
+  "final_far_percent": 3.3333333333333335,
+  "final_frr_percent": 5.0,
+  "final_tar_percent": 95.0,
+  "final_eer_percent": 4.166666666666667,
+  "final_eer_threshold": 0.3994,
+  "development_operating_points": {
+    "0.1": {
+      "target_far": 0.1,
+      "threshold": 0.38960000000000017,
+      "far": 0.1,
+      "frr": 0.0
+    },
+    "0.05": {
+      "target_far": 0.05,
+      "threshold": 0.39800000000000013,
+      "far": 0.05,
+      "frr": 0.0
+    },
+    "0.01": {
+      "target_far": 0.01,
+      "threshold": 0.41480000000000006,
+      "far": 0.0,
+      "frr": 0.0
+    },
+    "0.005": {
+      "target_far": 0.005,
+      "threshold": 0.41480000000000006,
+      "far": 0.0,
+      "frr": 0.0
+    },
+    "0.001": {
+      "target_far": 0.001,
+      "threshold": 0.41480000000000006,
+      "far": 0.0,
+      "frr": 0.0
+    },
+    "0.0": {
+      "target_far": 0.0,
+      "threshold": 0.41480000000000006,
+      "far": 0.0,
+      "frr": 0.0
+    }
+  }
+}

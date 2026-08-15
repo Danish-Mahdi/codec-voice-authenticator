@@ -1,0 +1,562 @@
+[
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\16.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.8076828718185425,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\16.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3574454188346863,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\16.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.3610282242298126,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\16.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.13886776566505432,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\17.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.7399160861968994,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\17.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3330462574958801,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\17.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.37159740924835205,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\17.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.12633559107780457,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\18.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.8138388395309448,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\18.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3486449122428894,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\18.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.3081459701061249,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\18.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.13169294595718384,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\19.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.7807245254516602,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\19.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3565942645072937,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\19.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.35774171352386475,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\19.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.11595036834478378,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\20.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.7900299429893494,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\20.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3343934416770935,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\20.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.35571449995040894,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-01\\20.wav",
+    "true_speaker": "Speaker-01",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.1195385530591011,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\16.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.3850441873073578,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\16.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.8903930187225342,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\16.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.3380882143974304,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\16.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.11045867204666138,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\17.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.3789237141609192,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\17.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.8566765189170837,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\17.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.30926626920700073,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\17.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.10057620704174042,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\18.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.27924907207489014,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\18.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.8575081825256348,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\18.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.2364058792591095,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\18.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.07622284442186356,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\19.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.3527200222015381,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\19.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.8839874267578125,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\19.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.33737272024154663,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\19.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.08720864355564117,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\20.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.33904939889907837,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\20.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.9036278128623962,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\20.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.3154110014438629,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-02\\20.wav",
+    "true_speaker": "Speaker-02",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.1048409640789032,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\16.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.414172887802124,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\16.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.30486807227134705,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\16.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.8207252025604248,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\16.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.09786622226238251,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\17.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.3780384957790375,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\17.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.3141407072544098,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\17.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.8303476572036743,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\17.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.09695381671190262,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\18.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.36482423543930054,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\18.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.30348750948905945,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\18.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.8333456516265869,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\18.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.08679009974002838,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\19.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.43052059412002563,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\19.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.33378201723098755,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\19.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.7983556985855103,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\19.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.10257203876972198,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\20.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.383473664522171,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\20.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.2710955739021301,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\20.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.8333002328872681,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-03\\20.wav",
+    "true_speaker": "Speaker-03",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.08718197047710419,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\16.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.12792184948921204,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\16.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.08845274150371552,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\16.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.08130335062742233,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\16.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.5760826468467712,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\17.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.0684962049126625,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\17.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.051488351076841354,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\17.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.041018031537532806,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\17.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.4105278253555298,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\18.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.11694110184907913,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\18.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.06082863360643387,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\18.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.027979295700788498,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\18.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.5042378902435303,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\19.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.14871586859226227,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\19.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.09609433263540268,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\19.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.1096116304397583,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\19.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.9574841856956482,
+    "genuine": true
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\20.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-01",
+    "score": 0.1287350207567215,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\20.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-02",
+    "score": 0.08745748549699783,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\20.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-03",
+    "score": 0.0967482477426529,
+    "genuine": false
+  },
+  {
+    "file": "D:\\Internships & Projects\\Proxima Internship\\voice_authenticator\\voice_auth (1)\\voice_auth\\data\\Speaker-04\\20.wav",
+    "true_speaker": "Speaker-04",
+    "claimed_speaker": "Speaker-04",
+    "score": 0.8909300565719604,
+    "genuine": true
+  }
+]

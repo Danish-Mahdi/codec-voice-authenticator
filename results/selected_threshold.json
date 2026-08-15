@@ -1,0 +1,12 @@
+{
+  "target_far": 0.01,
+  "selected_threshold": 0.41480000000000006,
+  "development_far": 0.0,
+  "development_frr": 0.0,
+  "development_eer": 0.0,
+  "development_eer_threshold": 0.41480000000000006,
+  "final_far": 0.03333333333333333,
+  "final_frr": 0.05,
+  "final_eer": 0.04166666666666667,
+  "final_eer_threshold": 0.3994
+}
